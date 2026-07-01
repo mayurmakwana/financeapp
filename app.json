@@ -1,0 +1,12 @@
+{
+  "name": "FinancialFreedomTracker",
+  "displayName": "Financial Freedom Tracker",
+  "expo": {
+    "name": "Financial Freedom Tracker",
+    "slug": "financial-freedom-tracker",
+    "version": "1.1.0",
+    "android": {
+      "package": "com.financialfreedomtracker"
+    }
+  }
+}

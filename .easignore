@@ -1,0 +1,16 @@
+# EAS Build
+.expo/
+dist/
+
+# Secrets
+.env
+.env.*
+*.keystore
+!android/app/debug.keystore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
